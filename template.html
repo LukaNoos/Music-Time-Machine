@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Timemachine Musique Live
+  </title>
+   <!-- STYLES -->
+  <link href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" rel="stylesheet"/>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+  </script>
+ </head>
+ <body>
+  <header>
+   <h1>
+    ~ MUSIC TIME MACHINE ~
+   </h1>
+   <br/>
+   <br/>
+   <label class="file-label">
+    Sélectionner un .csv
+    <input accept=".csv,text/csv" data-tm="file" id="file" type="file"/>
+   </label>
+   <button data-tm="reset" id="reset">
+    Tout réafficher
+   </button>
+   <button data-tm="blank" id="blank">
+    Télécharger un .csv vierge
+   </button>
+  </header>
+  <aside data-tm="gauche" id="gauche">
+   <input data-tm="q" id="q" placeholder="Recherche : groupe, salle, ville…" style="width:100%" type="search"/>
+   <details open="">
+    <summary>
+     Statut des groupes
+    </summary>
+    <div data-tm="statut" id="statut">
+    </div>
+   </details>
+   <h2>
+    Groupes
+   </h2>
+   <button data-tm="none" id="none">
+    Tout décocher
+   </button>
+   <button data-tm="all" id="all">
+    Tout cocher
+   </button>
+   <p data-tm="groupCount" id="groupCount">
+   </p>
+   <nav aria-label="Lettres des groupes" data-tm="alphabet" id="alphabet">
+   </nav>
+   <div data-tm="Groupe" id="Groupe">
+   </div>
+  </aside>
+  <main>
+   <div data-tm="map" id="map">
+   </div>
+   <button aria-controls="gauche" class="handle" data-label="Groupes" data-tm="handleTri" data-v="g" id="handleTri">
+    ←
+   </button>
+   <button aria-controls="Lieu" class="handle" data-label="Infos" data-tm="handleDetails" data-v="d" id="handleDetails">
+    →
+   </button>
+   <button aria-controls="frise" class="handle" data-label="Années" data-tm="handleFrise" data-v="b" id="handleFrise">
+    ↓
+   </button>
+   <details data-tm="pop" id="pop" open="">
+    <summary>
+     Pays affichés
+    </summary>
+    <button data-tm="pall" id="pall">
+     Tous
+    </button>
+    <button data-tm="pnone" id="pnone">
+     Aucun
+    </button>
+    <div data-tm="Pays" id="Pays">
+    </div>
+   </details>
+  </main>
+  <aside id="Lieu">
+   <h2>
+    Infos
+   </h2>
+   <p data-tm="total">
+   </p>
+   <div data-tm="Lieu" id="infos">
+   </div>
+  </aside>
+  <footer data-tm="frise" id="frise">
+   <h2>
+    Années
+   </h2>
+   <div data-tm="crumb" id="crumb">
+   </div>
+   <div class="bars" data-tm="bars" id="bars">
+   </div>
+  </footer>
+  <div data-tm="yt" id="yt">
+   <div>
+    <button data-tm="ytx" id="ytx">
+     Fermer
+    </button>
+    <span data-tm="ytt" id="ytt">
+    </span>
+   </div>
+   <iframe allow="autoplay; encrypted-media; fullscreen" referrerpolicy="strict-origin-when-cross-origin">
+   </iframe>
+  </div>
+  <!-- DONNEES -->
+  <!-- SCRIPTS -->
+ </body>
+</html>

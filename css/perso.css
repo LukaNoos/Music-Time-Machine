@@ -1,0 +1,130 @@
+:root {
+ --tm-accent:#d42a6c;
+ --tm-texte:#fff;
+ --tm-taille-compteur:1.2rem;
+}
+[data-tm="compteur-total"],[data-tm="compteur-affiches"],[data-tm="compteur-groupes"] {
+ color:var(--tm-accent);
+ font-size:var(--tm-taille-compteur);
+}
+/* =========================================
+   COMMANDES DES VOLETS
+   ========================================= */
+
+.handle {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    writing-mode: horizontal-tb;
+    transform: none !important;
+
+    background: var(--hot);
+    color: white;
+
+    border: 0;
+    border-radius: 6px;
+
+    padding: 8px 12px;
+    cursor: pointer;
+
+    z-index: 1001;
+}
+
+.volet-titre {
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.volet-fleche {
+    font-size: 22px;
+    line-height: 1;
+    font-weight: bold;
+}
+
+/* Groupe : bord gauche de la carte */
+#handleTri {
+    display: flex !important;
+    left: 8px;
+    right: auto;
+    top: 45%;
+}
+
+/* Infos : bord droit de la carte */
+#handleDetails {
+    display: flex !important;
+    right: 8px;
+    left: auto;
+    top: 45%;
+}
+
+/* Années : bas de la carte */
+#handleFrise {
+    display: flex !important;
+    top: auto;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%) !important;
+}
+
+/* Apparence des volets fermés */
+body.g #handleTri,
+body.d #handleDetails,
+body.b #handleFrise {
+    opacity: 0.85;
+}
+
+/* Survol */
+.handle:hover {
+    opacity: 1;
+    filter: brightness(1.15);
+}
+
+/* =========================================
+   FILTRES PAYS ET LOCALITÉS
+   ========================================= */
+
+.filtre-pays {
+    margin: 4px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.filtre-pays summary {
+    cursor: pointer;
+    padding: 5px;
+    font-weight: bold;
+}
+
+.filtre-pays summary label {
+    display: inline;
+    cursor: pointer;
+}
+
+/* Indentation des localités */
+
+.liste-localites {
+    margin-left: 22px;
+    padding: 4px 0;
+}
+
+.liste-localites label {
+    display: block;
+    padding: 3px 6px;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+/* Survol */
+
+.liste-localites label:hover {
+    background: var(--bg);
+    color: var(--hot);
+}
+
+/* Cases à cocher */
+
+.filtre-pays input[type="checkbox"] {
+    accent-color: var(--hot);
+}

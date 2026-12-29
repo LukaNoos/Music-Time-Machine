@@ -1,0 +1,93 @@
+body {
+	transition:grid-template-columns .3s ease;
+}	
+aside,footer {
+	transition:opacity .2s ease;
+	min-width:0;
+}
+body.g #gauche, body.d #Lieu, body.b footer {
+	opacity:0;
+	visibility:
+	hidden;
+	overflow:hidden;
+	padding:0;
+	border:0;
+}
+body.b {
+	grid-template-rows:auto 1fr 0;
+}
+main {
+	overflow:visible;
+}
+.handle {
+	position:absolute;
+	z-index:1001;
+	top:45%;
+	background:var(--hot);
+	color:white;
+	writing-mode:vertical-rl;
+	border:0;
+	padding:12px 4px;
+	box-shadow:0 2px 6px #0005;
+}
+#handleTri {
+	left:0;
+	transform:rotate(180deg);
+	}
+#handleDetails {
+	right:0;
+}
+body:not(.g) #handleTri,body:not(.d) #handleDetails {
+	display:none;
+}
+#handleFrise {
+	top:auto;
+	bottom:0;
+	left:45%;
+	writing-mode:horizontal-tb;
+	display:none;
+}
+body.b #handleFrise {
+	display:block;
+}
+footer {
+	min-height:0;
+}
+header {
+	flex-wrap:wrap;
+}
+#map {
+	z-index:0;
+}
+@media(max-width:800px) {
+	body {
+	display:grid;
+	grid-template-columns: minmax(0,1fr) !important;
+	grid-template-rows:auto auto 55vh auto auto;
+}
+header {
+	grid-column:1;
+}
+#gauche,main,#Lieu,footer {
+	grid-column:1;
+}
+body.g #gauche,body.d #Lieu,body.b footer {
+	display:none;
+}
+body.g #handleTri,body.d #handleDetails,body.b #handleFrise {
+	display:block;
+	position:fixed;
+	z-index:2000;
+} 
+#handleTri {
+	left:0;
+	top:45%;
+}
+#handleDetails {
+	right:0;
+	top:45%;
+}
+#handleFrise {
+	bottom:0;
+	left:45%}
+}
