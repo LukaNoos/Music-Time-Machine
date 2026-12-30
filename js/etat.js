@@ -1,14 +1,20 @@
+
 const $ = role => document.querySelector('[data-tm="' + role + '"]');
+
 const TM = {
     all: role => document.querySelectorAll('[data-tm="' + role + '"]'),
-    text: (role, value) => document.querySelectorAll('[data-tm="' + role + '"]').forEach(e => e.textContent = value),
+    text: (role, value) =>
+        document.querySelectorAll('[data-tm="' + role + '"]')
+            .forEach(e => e.textContent = value),
     value: role => $(role)?.value || '',
-    on: (role, event, fn) => document.querySelectorAll('[data-tm="' + role + '"]').forEach(e => e.addEventListener(event, fn)),
+    on: (role, event, fn) =>
+        document.querySelectorAll('[data-tm="' + role + '"]')
+            .forEach(e => e.addEventListener(event, fn)),
     run: (name, fn) => {
         try {
-            fn()
+            fn();
         } catch (e) {
-            console.warn('Timemachine / ' + name, e)
+            console.warn('Timemachine / ' + name, e);
         }
     }
 };
@@ -19,14 +25,19 @@ function el(tag, text, parent) {
     if (parent) parent.append(e);
     return e;
 }
-let rows = [],
-    off = {
-        statut: new Set(),
-        Pays: new Set(),
-        Groupe: new Set(),
-        Lieu: new Set()
-    },
-    sel = {};
+
+let rows = [];
+
+let off = {
+    statut: new Set(),
+    Pays: new Set(),
+    Groupe: new Set(),
+    Lieu: new Set(),
+    Salle: new Set(),
+    FestivalSoiree: new Set()
+};
+
+let sel = {};
 
 function nombre(v) {
     return v == null || v === '' ? '' : String(Number(v));

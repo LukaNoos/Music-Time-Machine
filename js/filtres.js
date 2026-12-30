@@ -1,12 +1,89 @@
+// ==================================================
+// IDENTIFIANTS GÉOGRAPHIQUES
+// ==================================================
+
+function lieuKey(r) {
+    return JSON.stringify([
+        r.Pays || '',
+        r.Lieu || ''
+    ]);
+}
+
+function salleKey(r) {
+    return JSON.stringify([
+        r.Pays || '',
+        r.Lieu || '',
+        r.Salle || ''
+    ]);
+}
+
+function festivalKey(r) {
+    return JSON.stringify([
+        r.Pays || '',
+        r.Lieu || '',
+        r['Festival/Soirée'] || ''
+    ]);
+}
+
+
+// ==================================================
+// SÉLECTION GÉOGRAPHIQUE PAR CONCERT
+// ==================================================
+
+// Contient les concerts désactivés géographiquement.
+
+function geoActif(r) {
+    return !off.Geo.has(r);
+}
+
+
+// Modifier l'état d'un ensemble de concerts.
+
+function selectionnerGeo(concerts, actif) {
+    concerts.forEach(r => {
+        if (actif) {
+            off.Geo.delete(r);
+        } else {
+            off.Geo.add(r);
+        }
+    });
+}
+
+
+// Une catégorie est cochée si au moins un de ses
+// concerts est autorisé géographiquement.
+
+function categorieGeoActive(concerts) {
+    return concerts.some(r => geoActif(r));
+}
+
+
+// ==================================================
+// FILTRAGE GLOBAL
+// ==================================================
+
 function match(r, skip = '', time = true) {
+    const ignorer = field =>
+        Array.isArray(skip)
+            ? skip.includes(field)
+            : skip === field;
+
+    // Permet de conserver toutes les options
+    // géographiques accessibles dans les menus.
+
+    const ignorerGeo = [
+        'Pays',
+        'Lieu',
+        'Salle',
+        'Festival/Soirée'
+    ].some(field => ignorer(field));
+
     return (
-        (skip === 'statut' || !off.statut.has(r.statut)) &&
+        (ignorer('statut') || !off.statut.has(r.statut)) &&
 
-        (skip === 'Pays' || !off.Pays.has(r.Pays)) &&
+        (ignorer('Groupe') || !off.Groupe.has(r.Groupe)) &&
 
-        (skip === 'Groupe' || !off.Groupe.has(r.Groupe)) &&
-
-        (skip === 'Lieu' || !off.Lieu.has(r.Lieu)) &&
+        (ignorerGeo || geoActif(r)) &&
 
         (
             !TM.value('q') ||
@@ -24,13 +101,13 @@ function match(r, skip = '', time = true) {
         ) &&
 
         (
-            skip === 'Pays' ||
+            ignorerGeo ||
             !sel.pays ||
             r.Pays === sel.pays
         ) &&
 
         (
-            skip === 'Lieu' ||
+            ignorerGeo ||
             !sel.lieu ||
             r.Lieu === sel.lieu
         )

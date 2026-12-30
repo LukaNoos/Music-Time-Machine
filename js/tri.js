@@ -1,6 +1,8 @@
 const paysOuverts = new Set();
+const lieuxOuverts = new Set();
+const sectionsOuvertes = new Set();
 const expanded = new Set();
-let alphabetReady = false;
+
 const lettres = ['0-9', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'];
 
 function lettre(v) {
@@ -8,102 +10,312 @@ function lettre(v) {
     return /^[A-Z]$/.test(c) ? c : '0-9';
 }
 
-function options(rows, field) {
-    return [...new Set(rows.map(r => r[field]).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'fr'));
+
+function options(data, field) {
+    return [...new Set(
+        data.map(r => r[field]).filter(
+            v => v && String(v).trim()
+        )
+    )].sort((a, b) => a.localeCompare(b, 'fr'));
 }
 
-function counts(rows, field) {
+
+function counts(data, field) {
     const m = new Map();
-    rows.forEach(r => m.set(r[field], (m.get(r[field]) || 0) + 1));
+
+    data.forEach(r => {
+        m.set(r[field], (m.get(r[field]) || 0) + 1);
+    });
+
     return m;
 }
+
+
+// ==================================================
+// STATUTS
+// ==================================================
 
 function checkList(id, field, data) {
     const box = $(id);
     if (!box) return;
+
     box.replaceChildren();
+
     const count = counts(data, field);
+
     options(data, field).forEach(v => {
-        const label = el('label', null, box),
-            c = el('input', null, label);
+        const label = el('label', null, box);
+        const c = el('input', null, label);
+
         c.type = 'checkbox';
         c.checked = !off[field].has(v);
+
         c.onchange = () => {
-            c.checked ? off[field].delete(v) : off[field].add(v);
-            actualiser()
+            if (c.checked) {
+                off[field].delete(v);
+            } else {
+                off[field].add(v);
+            }
+
+            actualiser();
         };
+
         label.append(' ' + v + ' (' + count.get(v) + ')');
     });
 }
 
+
+// ==================================================
+// GROUPES ET ALPHABET
+// ==================================================
+
 function afficherGroupes(data) {
-    const count = counts(data, 'Groupe'),
-        vals = options(data, 'Groupe'),
-        by = {};
+    const count = counts(data, 'Groupe');
+    const vals = options(data, 'Groupe');
+    const by = {};
+
     lettres.forEach(l => by[l] = []);
     vals.forEach(v => by[lettre(v)].push(v));
-    const nav = $('alphabet'),
-        box = $('Groupe');
+
+    const nav = $('alphabet');
+    const box = $('Groupe');
+
     if (nav) nav.replaceChildren();
     if (box) box.replaceChildren();
+
     lettres.forEach(l => {
-        const list = by[l],
-            btn = nav ? el('button', l, nav) : document.createElement('button');
-        btn.disabled = !list.length;
-        btn.title = l + ' : ' + list.length + ' groupes';
-        btn.setAttribute('aria-expanded', expanded.has(l));
-        btn.classList.toggle('on', expanded.has(l));
-        btn.onclick = () => {
-            expanded.has(l) ? expanded.delete(l) : expanded.add(l);
-            actualiser()
-        };
+        const list = by[l];
+        const btn = nav ? el('button', l, nav) : null;
+
+        if (btn) {
+            btn.disabled = !list.length;
+            btn.title = l + ' : ' + list.length + ' groupes';
+
+            btn.setAttribute(
+                'aria-expanded',
+                expanded.has(l)
+            );
+
+            btn.classList.toggle(
+                'on',
+                expanded.has(l)
+            );
+
+            btn.onclick = () => {
+                if (expanded.has(l)) {
+                    expanded.delete(l);
+                } else {
+                    expanded.add(l);
+                }
+
+                actualiser();
+            };
+        }
+
         if (!list.length || !box) return;
+
         const d = el('details', null, box);
+
         d.open = expanded.has(l) || !!TM.value('q');
+
         d.ontoggle = () => {
             if (TM.value('q')) return;
-            if (d.open) expanded.add(l);
-            else expanded.delete(l);
-            btn.setAttribute('aria-expanded', d.open);
-            btn.classList.toggle('on', d.open)
-        };
-        const s = el('summary', l + ' — ' + list.length + ' groupes', d);
-        const actions = el('div', null, d);
-        for (const [text, checked] of [
-                ['Tout cocher', true],
-                ['Tout décocher', false]
-            ]) {
-            const b = el('button', text, actions);
-            b.onclick = () => {
-                list.forEach(v => checked ? off.Groupe.delete(v) : off.Groupe.add(v));
-                actualiser()
+
+            if (d.open) {
+                expanded.add(l);
+            } else {
+                expanded.delete(l);
             }
-        }
+
+            if (btn) {
+                btn.setAttribute('aria-expanded', d.open);
+                btn.classList.toggle('on', d.open);
+            }
+        };
+
+        el(
+            'summary',
+            l + ' — ' + list.length + ' groupes',
+            d
+        );
+
+        const actions = el('div', null, d);
+
+        [
+            ['Tout cocher', true],
+            ['Tout décocher', false]
+        ].forEach(([text, checked]) => {
+            const b = el('button', text, actions);
+
+            b.onclick = () => {
+                list.forEach(v => {
+                    if (checked) {
+                        off.Groupe.delete(v);
+                    } else {
+                        off.Groupe.add(v);
+                    }
+                });
+
+                actualiser();
+            };
+        });
+
         list.forEach(v => {
-            const lab = el('label', null, d),
-                c = el('input', null, lab);
+            const lab = el('label', null, d);
+            const c = el('input', null, lab);
+
             c.type = 'checkbox';
             c.checked = !off.Groupe.has(v);
+
             c.onchange = () => {
-                c.checked ? off.Groupe.delete(v) : off.Groupe.add(v);
-                actualiser()
+                if (c.checked) {
+                    off.Groupe.delete(v);
+                } else {
+                    off.Groupe.add(v);
+                }
+
+                actualiser();
             };
-            lab.append(' ' + v + ' (' + count.get(v) + ')')
+
+            lab.append(
+                ' ' + v + ' (' + count.get(v) + ')'
+            );
         });
     });
-    TM.text('groupCount', vals.length + ' groupes disponibles');
+
+    TM.text(
+        'groupCount',
+        vals.length + ' groupes disponibles'
+    );
 }
 
+
+// ==================================================
+// SÉLECTION GÉOGRAPHIQUE
+// ==================================================
+
+function reprendreSelectionGeographique() {
+    sel.pays = null;
+    sel.lieu = null;
+}
+
+
+// Toutes les cases géographiques sont calculées
+// à partir des concerts réellement autorisés.
+//
+// Elles ne dépendent pas du nom seul,
+// ni de l'état mémorisé d'une autre checkbox.
+
+function etatGeographique(checkbox, concerts) {
+    checkbox.checked = categorieGeoActive(concerts);
+}
+
+
+// Modifier les concerts concernés par une case.
+
+function modifierGeographie(concerts, actif) {
+    reprendreSelectionGeographique();
+
+    selectionnerGeo(concerts, actif);
+
+    actualiser();
+}
+
+
+// ==================================================
+// SALLES ET FESTIVALS / SOIRÉES
+// ==================================================
+
+function ajouterValeurs(
+    parent,
+    data,
+    field,
+    nomSection,
+    cleOuverture
+) {
+    const valeurs = options(data, field);
+
+    const details = el('details', null, parent);
+    details.className = 'filtre-sous-section';
+
+    details.open = sectionsOuvertes.has(cleOuverture);
+
+    details.ontoggle = () => {
+        if (details.open) {
+            sectionsOuvertes.add(cleOuverture);
+        } else {
+            sectionsOuvertes.delete(cleOuverture);
+        }
+    };
+
+    el(
+        'summary',
+        nomSection + ' (' + valeurs.length + ')',
+        details
+    );
+
+    const liste = el('div', null, details);
+
+    valeurs.forEach(v => {
+
+        // Concerts correspondant aux filtres
+        // utilisés pour construire le menu.
+
+        const concertsValeur = data.filter(
+            r => r[field] === v
+        );
+
+        // Tous les concerts de cette catégorie
+        // dans cette localité précise.
+        //
+        // Important : l'état de la case ne doit pas
+        // dépendre d'un autre filtre de groupe,
+        // de statut, de date ou de recherche.
+
+        const reference = concertsValeur[0];
+
+        const concertsEtat = rows.filter(r =>
+            r.Pays === reference.Pays &&
+            r.Lieu === reference.Lieu &&
+            r[field] === v
+        );
+
+        const label = el('label', null, liste);
+        const checkbox = el('input', null, label);
+
+        checkbox.type = 'checkbox';
+
+        etatGeographique(
+            checkbox,
+            concertsEtat
+        );
+
+        checkbox.onchange = () => {
+            modifierGeographie(
+                concertsEtat,
+                checkbox.checked
+            );
+        };
+
+        label.append(
+            ' ' + v + ' (' + concertsValeur.length + ')'
+        );
+    });
+}
+
+
+// ==================================================
+// PAYS ET LOCALITÉS
+// ==================================================
+
 function afficherPays(data) {
+    const conteneurs = TM.all('Pays');
 
-    const box = TM.all('Pays');
-
-    if (!box.length) return;
+    if (!conteneurs.length) return;
 
     const pays = options(data, 'Pays');
 
-    box.forEach(conteneur => {
-
+    conteneurs.forEach(conteneur => {
         conteneur.replaceChildren();
 
         pays.forEach(nomPays => {
@@ -112,150 +324,263 @@ function afficherPays(data) {
                 r => r.Pays === nomPays
             );
 
-            // Sous-menu dépliable du pays
-            const details = el(
+            // Tous les concerts de ce pays.
+
+            const concertsPaysEtat = rows.filter(
+                r => r.Pays === nomPays
+            );
+
+            const detailsPays = el(
                 'details',
                 null,
                 conteneur
             );
 
-            details.className = 'filtre-pays';
-			
-			details.open = paysOuverts.has(nomPays);
+            detailsPays.className = 'filtre-pays';
 
-			details.addEventListener('toggle', () => {
+            detailsPays.open =
+                paysOuverts.has(nomPays) ||
+                sel.pays === nomPays;
 
-			if (details.open) {
-        paysOuverts.add(nomPays);
-    } 
-			else {
-        paysOuverts.delete(nomPays);
-    }
-});
+            detailsPays.ontoggle = () => {
+                if (detailsPays.open) {
+                    paysOuverts.add(nomPays);
+                } else {
+                    paysOuverts.delete(nomPays);
+                }
+            };
 
-            // Titre du pays
-            const summary = el(
+
+            // --------------------------------------
+            // CHECKBOX DU PAYS
+            // --------------------------------------
+
+            const summaryPays = el(
                 'summary',
                 null,
-                details
+                detailsPays
             );
 
-            const lignePays = el(
+            const labelPays = el(
                 'label',
                 null,
-                summary
+                summaryPays
             );
 
-            const casePays = el(
+            const checkboxPays = el(
                 'input',
                 null,
-                lignePays
+                labelPays
             );
 
-            casePays.type = 'checkbox';
+            checkboxPays.type = 'checkbox';
 
-            casePays.checked =
-                !off.Pays.has(nomPays);
+            etatGeographique(
+                checkboxPays,
+                concertsPaysEtat
+            );
 
-            lignePays.append(
+            labelPays.append(
                 ' ' + nomPays +
                 ' (' + concertsPays.length + ')'
             );
 
-            // Evite de déplier le pays
-            // lorsque l'on clique sur sa case
-            casePays.addEventListener(
-                'click',
-                event => event.stopPropagation()
-            );
-
-            casePays.onchange = () => {
-
-                if (casePays.checked) {
-                    off.Pays.delete(nomPays);
-                } else {
-                    off.Pays.add(nomPays);
-                }
-
-                actualiser();
+            checkboxPays.onclick = e => {
+                e.stopPropagation();
             };
 
-            // Localités appartenant au pays
+            checkboxPays.onchange = () => {
+                modifierGeographie(
+                    concertsPaysEtat,
+                    checkboxPays.checked
+                );
+            };
+
+
+            // --------------------------------------
+            // LISTE DES LOCALITÉS
+            // --------------------------------------
+
+            const listeLocalites = el(
+                'div',
+                null,
+                detailsPays
+            );
+
+            listeLocalites.className =
+                'liste-localites';
+
             const localites = options(
                 concertsPays,
                 'Lieu'
             );
 
-            const liste = el(
-                'div',
-                null,
-                details
-            );
-
-            liste.className = 'liste-localites';
-
             localites.forEach(localite => {
 
-                const label = el(
-                    'label',
-                    null,
-                    liste
+                const concertsLieu = concertsPays.filter(
+                    r => r.Lieu === localite
                 );
 
-                const checkbox = el(
-                    'input',
-                    null,
-                    label
+                // Tous les concerts de cette localité
+                // dans ce pays uniquement.
+
+                const concertsLieuEtat = rows.filter(
+                    r =>
+                        r.Pays === nomPays &&
+                        r.Lieu === localite
                 );
 
-                checkbox.type = 'checkbox';
+                const cleLieu = lieuKey({
+                    Pays: nomPays,
+                    Lieu: localite
+                });
 
-                checkbox.checked =
-                    !off.Lieu.has(localite);
+                const detailsLieu = el(
+                    'details',
+                    null,
+                    listeLocalites
+                );
 
-                checkbox.onchange = () => {
+                detailsLieu.className =
+                    'filtre-localite';
 
-                    if (checkbox.checked) {
-                        off.Lieu.delete(localite);
+                detailsLieu.id =
+                    'ville-' +
+                    encodeURIComponent(nomPays) +
+                    '-' +
+                    encodeURIComponent(localite);
+
+                detailsLieu.open =
+                    lieuxOuverts.has(cleLieu) ||
+                    (
+                        sel.pays === nomPays &&
+                        sel.lieu === localite
+                    );
+
+                detailsLieu.ontoggle = () => {
+                    if (detailsLieu.open) {
+                        lieuxOuverts.add(cleLieu);
                     } else {
-                        off.Lieu.add(localite);
+                        lieuxOuverts.delete(cleLieu);
                     }
-
-                    actualiser();
                 };
 
-                const nombre = concertsPays.filter(
-                    r => r.Lieu === localite
-                ).length;
 
-                label.append(
+                // ----------------------------------
+                // CHECKBOX DE LA LOCALITÉ
+                // ----------------------------------
+
+                const summaryLieu = el(
+                    'summary',
+                    null,
+                    detailsLieu
+                );
+
+                const labelLieu = el(
+                    'label',
+                    null,
+                    summaryLieu
+                );
+
+                const checkboxLieu = el(
+                    'input',
+                    null,
+                    labelLieu
+                );
+
+                checkboxLieu.type = 'checkbox';
+
+                etatGeographique(
+                    checkboxLieu,
+                    concertsLieuEtat
+                );
+
+                labelLieu.append(
                     ' ' + localite +
-                    ' (' + nombre + ')'
+                    ' (' + concertsLieu.length + ')'
+                );
+
+                checkboxLieu.onclick = e => {
+                    e.stopPropagation();
+                };
+
+                checkboxLieu.onchange = () => {
+                    modifierGeographie(
+                        concertsLieuEtat,
+                        checkboxLieu.checked
+                    );
+                };
+
+
+                // ----------------------------------
+                // SALLES ET FESTIVALS DE LA LOCALITÉ
+                // ----------------------------------
+
+                const contenuLieu = el(
+                    'div',
+                    null,
+                    detailsLieu
+                );
+
+                contenuLieu.className =
+                    'liste-etablissements';
+
+
+                ajouterValeurs(
+                    contenuLieu,
+                    concertsLieu,
+                    'Salle',
+                    'Salles',
+                    'salle|' + cleLieu
+                );
+
+
+                ajouterValeurs(
+                    contenuLieu,
+                    concertsLieu,
+                    'Festival/Soirée',
+                    'Festivals / soirées',
+                    'festival|' + cleLieu
                 );
             });
         });
     });
 }
 
-function afficherTri(){
+
+// ==================================================
+// AFFICHAGE GLOBAL DES FILTRES
+// ==================================================
+
+function afficherTri() {
 
     afficherGroupes(
-        rows.filter(
-            r => match(r,'Groupe')
+        rows.filter(r =>
+            match(r, 'Groupe')
         )
     );
+
 
     checkList(
         'statut',
         'statut',
-        rows.filter(
-            r => match(r,'statut')
+        rows.filter(r =>
+            match(r, 'statut')
         )
     );
 
-    afficherPays(
-        rows.filter(
-            r => match(r,'Pays')
-        )
+
+    // Les éléments géographiques restent
+    // accessibles même lorsqu'ils sont désactivés.
+
+    const donneesMenuPays = rows.filter(r =>
+        match(r, [
+            'Pays',
+            'Lieu',
+            'Salle',
+            'Festival/Soirée'
+        ])
     );
+
+    afficherPays(donneesMenuPays);
 }

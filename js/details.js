@@ -1,24 +1,25 @@
 function panel(shown) {
-    const p = $('Lieu');
-    if (!p) return;
-    p.textContent = '';
-    el('h2', sel.lieu || sel.pays || 'Europe', p);
-    for (const [t, f] of [
-            ['Festivals et soirées', 'Festival/Soirée'],
-            ['Salles', 'Salle']
-        ]) {
-        const c = {};
-        shown.forEach(r => r[f] && (c[r[f]] = (c[r[f]] || 0) + 1));
-        const d = el('details', null, p);
-        el('summary', `${t} (${Object.keys(c).length})`, d);
-        Object.entries(c).sort((a, b) => b[1] - a[1]).forEach(([n, k]) => {
-            const b = el('button', `${n} : ${k}`, d);
-            b.onclick = () => {
-                TM.all('q').forEach(e => e.value = n);
-                actualiser()
-            }
-        })
-    }
+const p = $('Lieu');
+if (!p) return;
+
+p.textContent = '';
+
+const paysSelectionnes = [
+    ...new Set(
+        shown
+            .map(r => r.Pays)
+            .filter(Boolean)
+    )
+].sort((a, b) => a.localeCompare(b, 'fr'));
+
+el(
+    'h2',
+    paysSelectionnes.length
+        ? paysSelectionnes.join(', ')
+        : 'Aucun pays sélectionné',
+    p
+);
+
     const key = r => (r['Année'] || 0) * 1e4 + (r.Mois || 0) * 100 + +r.Jour;
     [...shown].sort((a, b) => key(b) - key(a)).slice(0, 100).forEach(r => {
         const a = el('article', null, p),
@@ -62,5 +63,5 @@ function panel(shown) {
             }
         }
     });
-    if (shown.length > 100) el('p', '100 passages les plus récents affichés. Filtre pour voir les autres.', p)
+    if (shown.length > 100) el('p', '100 concerts les plus récents affichés.', p)
 }

@@ -1,93 +1,262 @@
-body {
-	transition:grid-template-columns .3s ease;
-}	
-aside,footer {
-	transition:opacity .2s ease;
-	min-width:0;
+#pop {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    width: 320px;
+    height: 420px;
+
+    min-width: 220px;
+    min-height: 120px;
+
+    max-width: 80%;
+    max-height: 80%;
+
+    overflow: auto;
+    resize: both;
+
+    padding: 0 10px 12px;
+
+    background: var(--pane);
+    border: 1px solid var(--line);
+
+    z-index: 999;
 }
-body.g #gauche, body.d #Lieu, body.b footer {
-	opacity:0;
-	visibility:
-	hidden;
-	overflow:hidden;
-	padding:0;
-	border:0;
+
+
+/* ========================================
+   PANNEAU PAYS REPLIÉ
+   ======================================== */
+
+#pop:has(> details:not([open])) {
+    height: auto !important;
+
+    min-height: 0 !important;
+    max-height: none;
+
+    overflow: hidden;
+    resize: none;
+
+    padding-bottom: 0;
 }
-body.b {
-	grid-template-rows:auto 1fr 0;
+
+
+/* ========================================
+   POIGNÉE DE DÉPLACEMENT
+   ======================================== */
+
+#pop .pop-entete {
+    position: sticky;
+    top: 0;
+
+    float: left;
+    width: 30px;
+    height: 0;
+
+    z-index: 12;
 }
-main {
-	overflow:visible;
+
+#pop .pop-poignee {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 26px;
+    height: 32px;
+
+    padding: 0;
+
+    cursor: grab;
+    user-select: none;
+    touch-action: none;
+
+    color: var(--hot);
+    background: var(--pane);
+
+    font-size: 19px;
 }
-.handle {
-	position:absolute;
-	z-index:1001;
-	top:45%;
-	background:var(--hot);
-	color:white;
-	writing-mode:vertical-rl;
-	border:0;
-	padding:12px 4px;
-	box-shadow:0 2px 6px #0005;
+
+#pop .pop-poignee:active {
+    cursor: grabbing;
 }
-#handleTri {
-	left:0;
-	transform:rotate(180deg);
-	}
-#handleDetails {
-	right:0;
+
+
+/* ========================================
+   TITRE DU PANNEAU
+   ======================================== */
+
+#pop > details {
+    margin: 0;
 }
-body:not(.g) #handleTri,body:not(.d) #handleDetails {
-	display:none;
+
+#pop > details > summary {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+    min-height: 34px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 6px 8px 6px 32px;
+
+    background: var(--pane);
+    border-bottom: 1px solid var(--line);
+
+    cursor: pointer;
+    font-weight: bold;
 }
-#handleFrise {
-	top:auto;
-	bottom:0;
-	left:45%;
-	writing-mode:horizontal-tb;
-	display:none;
+
+
+#pop > details > summary::before {
+    content: "▸";
+    margin-right: 7px;
 }
-body.b #handleFrise {
-	display:block;
+
+#pop > details[open] > summary::before {
+    content: "▾";
 }
-footer {
-	min-height:0;
+
+
+/* ========================================
+   BOUTONS TOUS / AUCUN
+   ======================================== */
+
+#pop .pop-actions {
+    display: flex;
+    gap: 5px;
+    padding: 8px 0;
 }
-header {
-	flex-wrap:wrap;
+
+
+/* ========================================
+   FILTRES GÉOGRAPHIQUES
+   ======================================== */
+
+#pop .filtre-pays {
+    margin: 5px 0;
 }
-#map {
-	z-index:0;
+
+#pop .liste-localites {
+    padding-left: 12px;
 }
-@media(max-width:800px) {
-	body {
-	display:grid;
-	grid-template-columns: minmax(0,1fr) !important;
-	grid-template-rows:auto auto 55vh auto auto;
+
+#pop .filtre-localite {
+    margin: 4px 0;
 }
-header {
-	grid-column:1;
+
+#pop .liste-etablissements {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    min-width: 0;
+
+    padding-left: 15px;
 }
-#gauche,main,#Lieu,footer {
-	grid-column:1;
+
+#pop .filtre-sous-section {
+    width: 100%;
+    min-width: 0;
+
+    margin: 4px 0;
 }
-body.g #gauche,body.d #Lieu,body.b footer {
-	display:none;
+
+#pop .filtre-sous-section > div {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    min-width: 0;
+
+    padding-left: 12px;
 }
-body.g #handleTri,body.d #handleDetails,body.b #handleFrise {
-	display:block;
-	position:fixed;
-	z-index:2000;
-} 
-#handleTri {
-	left:0;
-	top:45%;
+
+
+/* ========================================
+   CASES À COCHER
+   ======================================== */
+
+#pop label {
+    display: flex;
+    align-items: flex-start;
+
+    width: 100%;
+    min-width: 0;
+
+    margin: 3px 0;
+
+    white-space: normal;
+    overflow-wrap: anywhere;
+
+    cursor: pointer;
 }
-#handleDetails {
-	right:0;
-	top:45%;
+
+#pop input[type="checkbox"] {
+    appearance: auto;
+
+    width: 15px !important;
+    height: 15px !important;
+
+    min-width: 15px;
+    min-height: 15px;
+
+    margin: 1px 6px 0 0;
+    padding: 0;
+
+    flex: 0 0 15px;
+
+    accent-color: var(--hot);
+    cursor: pointer;
 }
-#handleFrise {
-	bottom:0;
-	left:45%}
+
+
+/* ========================================
+   POIGNÉE DE REDIMENSIONNEMENT
+   ======================================== */
+
+#pop::-webkit-resizer {
+    background: linear-gradient(
+        135deg,
+        transparent 35%,
+        var(--hot) 35%,
+        var(--hot) 45%,
+        transparent 45%,
+        transparent 55%,
+        var(--hot) 55%,
+        var(--hot) 65%,
+        transparent 65%
+    );
+}
+
+
+/* ========================================
+   VERSION MOBILE
+   ======================================== */
+
+@media (max-width: 800px) {
+
+    #pop {
+        width: min(280px, 85%);
+        height: 300px;
+
+        min-width: 180px;
+        min-height: 100px;
+
+        max-width: 90%;
+        max-height: 90%;
+    }
+
+    #pop:has(> details:not([open])) {
+        height: auto !important;
+
+        min-height: 0 !important;
+        max-height: none;
+
+        overflow: hidden;
+        resize: none;
+
+        padding-bottom: 0;
+    }
 }
