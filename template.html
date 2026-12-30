@@ -4,10 +4,11 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width,initial-scale=1" name="viewport"/>
   <title>
-   Timemachine Musique Live
+   MUSIC TIME MACHINE : travel through Time, Space & Sound
   </title>
    <!-- STYLES -->
   <link href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" rel="stylesheet"/>
+  <link href="/css/style.css" rel="stylesheet"/>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
   </script>
  </head>
@@ -15,19 +16,17 @@
   <header>
    <h1>
     ~ MUSIC TIME MACHINE ~
-   </h1>
-   <br/>
-   <br/>
+   </h1><br>
+   <span><b>Travel through Time, Space & Sound</b></span>
+   <div id="options">
    <label class="file-label">
     Sélectionner un .csv
     <input accept=".csv,text/csv" data-tm="file" id="file" type="file"/>
    </label>
-   <button data-tm="reset" id="reset">
-    Tout réafficher
-   </button>
    <button data-tm="blank" id="blank">
     Télécharger un .csv vierge
    </button>
+   </div>
   </header>
   <aside data-tm="gauche" id="gauche">
    <input data-tm="q" id="q" placeholder="Recherche : groupe, salle, ville…" style="width:100%" type="search"/>
@@ -66,19 +65,32 @@
    <button aria-controls="frise" class="handle" data-label="Années" data-tm="handleFrise" data-v="b" id="handleFrise">
     ↓
    </button>
-   <details data-tm="pop" id="pop" open="">
-    <summary>
-     Pays affichés
-    </summary>
-    <button data-tm="pall" id="pall">
-     Tous
-    </button>
-    <button data-tm="pnone" id="pnone">
-     Aucun
-    </button>
-    <div data-tm="Pays" id="Pays">
+<div id="pop" data-tm="pop">
+
+    <div class="pop-entete">
+        <span class="pop-poignee"
+              title="Déplacer le panneau">
+            ⠿
+        </span>
     </div>
-   </details>
+
+    <details open>
+        <summary>Pays</summary>
+
+        <div class="pop-actions">
+            <button data-tm="pall" id="pall">
+                Tous
+            </button>
+
+            <button data-tm="pnone" id="pnone">
+                Aucun
+            </button>
+        </div>
+
+        <div data-tm="Pays" id="Pays"></div>
+    </details>
+
+</div>
   </main>
   <aside id="Lieu">
    <h2>

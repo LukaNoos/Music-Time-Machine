@@ -38,7 +38,7 @@ A;Airbourne;;Amnéville;France;Snowhall Park;;Sonisphère;9;6;2013;;
 A;Airbourne;;Clisson;France;;Mainstage 1;Hellfest;20;6;2015;;
 A;Airbourne;;Seignosse ;France;Tube;;;11;7;2023;;Vegan Piranha
 A;Alestorm;;Clisson;France;;Temple;Hellfest;16;6;2017;;
-A;All Pigs Must Die;;Clisson;France;;;Hellfest;;;2016;;
+A;All Pigs Must Die;;Clisson;France;;Warzone;Hellfest;;6;2016;;
 A;Alber Jupiter;;Lyon ;France;Marché Gare;;;5;3;2025;;This Will Destroy You
 A;Alber Jupiter;;Bourlon;France;;Paon;Rock In Bourlon;28;6;2026;;
 A;Alcest;;Saint-Nolff;France;;Dave Mustage;Motocultor;16;8;2015;;
@@ -77,7 +77,7 @@ A;Angstskrig;;Londres;Royaume-Uni;Underworld;;Cosmic Void;17;9;2023;;
 A;Animals As Leaders;;Bordeaux;France;Rock School Barbey;;;;;2013;;
 A;Animals As Leaders;;Jaroměř;Tchéquie;;Jägermeister;Brutal Assault;11;8;2016;;
 A;Animals As Leaders;;Clisson;France;;Mainstage 1;Hellfest;16;6;2017;;
-A;Anthrax;;Clisson;France;;;Hellfest;;;2016;;
+A;Anthrax;;Clisson;France;;Mainstage 1;Hellfest;17;6;2016;;
 A;Anomalie;;Londres;Royaume-Uni;Electric Ballroom;;Cosmic Void;17;9;2023;;
 A;Aosoth ;SPLIT;Angoulême ;France;Nef;;;;;2011;;Watain, Shining
 A;Aosoth ;SPLIT;Clisson;France;;Temple;Hellfest;17;6;2012;;
@@ -85,7 +85,7 @@ A;A Perfect Circle;;Clisson;France;;Mainstage 1;Hellfest;22;6;2018;;
 A;Apocalyptica;;Clisson;France;;Mainstage 2;Hellfest;17;6;2017;;
 A;Apocalyptica;;Saint-Nolff;France;;;Motocultor;;;2022;;
 A;Årabrot;;Bordeaux;France;Fridge (RIP);;;13;10;2016;;Weedeater
-A;Årabrot;;Clisson;France;;Valley;Hellfest;;;2019;;
+A;Årabrot;;Clisson;France;;Valley;Hellfest;;6;2019;;
 A;Årabrot;;Auzas;France;;;Homme Sauvage;;;2022;;
 A;Architects;;Viveiro;Espagne;;Chaos Stage;Resurrection Fest;31;7;2014;;
 A;Architects;;Bordeaux;France;Iboat (RIP);;;;;2015;;
@@ -109,7 +109,7 @@ A;Atmospheres;;Saint-Nolff;France;;;Motocultor;;;2016;;
 A;Audrey Horne;;Theix;France;;Dave Mustage;Motocultor;19;8;2012;;
 A;Au-dessus;;Clisson;France;;Temple;Hellfest;24;6;2018;;
 A;Au-dessus;;Saint-Nolff;France;;;Motocultor;;;2019;;
-A;Aura Noir;;Clisson;France;;Blackwaters;Fall Of Summer;5;9;2014;;
+A;Aura Noir;;Torcy;France;;Blackwaters;Fall Of Summer;5;9;2014;;
 A;Author & Punisher;;Tilburg;Pays-Bas;013 Poppodium;Green Room;Roadburn;23;4;2017;;
 A;Author & Punisher;;Villeurbanne ;France;Transbordeur;;;;;2022;;Health, Perturbator
 A;Author & Punisher;;Bourlon;France;;Abreuvoir;Rock In Bourlon;26;6;2026;feat. Fange;
@@ -171,7 +171,7 @@ B;Black Rainbows;;Bilbao ;Espagne;Santana 27;;Kriston Fest;;;2016;;
 B;Black Rainbows;;Clisson;France;;Valley;Hellfest;23;6;2018;;
 B;Black Rainbows;;Pessac ;France;MAC 3;;Sidéral Bordeaux Psych Fest;12;5;2023;Astrodøme;
 B;Black Sabbath;RIP;Clisson;France;;Mainstage 1;Hellfest;22;6;2014;;
-B;Black Sabbath;RIP;Clisson;France;;;Hellfest;;;2016;;
+B;Black Sabbath;RIP;Clisson;France;;Mainstage 1;Hellfest;19;6;2016;;
 B;Blacklodge;;Clermont-Ferrand ;France;Maison de l'Oradou (RIP);;Surrender to Death;15;10;2011;;
 B;Blacklodge;;Clisson;France;;Temple;Hellfest;22;6;2014;;
 B;Blood Ceremony;;Clisson;France;;Valley;Hellfest;17;6;2017;;
@@ -196,12 +196,11 @@ B;Bongzilla;;Tilburg;Pays-Bas;013 Poppodium;Mainstage;Roadburn;20;4;2017;;
 B;Bongzilla;;Clisson;France;;Valley;Hellfest;22;6;2018;;
 B;Borgne;;Saint-Alban ;France;Caravan'Sérail (RIP);;;28;6;2012;Rituels Européens MMXII;Forteresse, Oratorium
 B;Borgne;;Clisson;France;;Temple;Hellfest;22;6;2014;;
-B;Borknagar;;Clisson;France;;Temple;Hellfest;;;;;
 B;Borknagar;;Londres;Royaume-Uni;Electric Ballroom;;Cosmic Void;17;9;2023;;
 B;Boy Harsher;;Poitiers ;France;Confort Moderne;;;16;11;2019;;
 B;Boy Harsher;;Tilburg;Pays-Bas;;;Roadburn;;;2023;;
 B;Boy Harsher;;Villeurbanne ;France;Transbordeur;;;14;11;2026;;
-B;Bruit;;Braud-et-Saint-Louis;France;;;Black Bass;;;2022;;
+B;Bruit;;Braud-et-Saint-Louis;France;;;Black Bass;26;8;2022;;
 B;Bruit;;Auzas;France;;;Homme Sauvage;;;2022;;
 B;Bruit;;Bourlon;France;;Abreuvoir;Rock In Bourlon;27;6;2026;;
 B;Brutus;;Tilburg;Pays-Bas;;;Roadburn;;;2023;;
@@ -237,7 +236,7 @@ C;Carpenter Brut;;Carhaix;France;;;Motocultor;;;2025;;
 C;Castle Rat;;Lyon ;France;Subsistances;;;31;10;2025;;
 C;Cataya;;Bordeaux;France;Fridge (RIP);;;;;2015;;
 C;Cattle Decapitation;;Jaroměř;Tchéquie;;Metal Gate;Brutal Assault;12;8;2016;;
-C;Cattle Decapitation;;Torcy;France;;;Fall Of Summer;;;2017;;
+C;Cattle Decapitation;;Torcy;France;;;Fall Of Summer;9;9;2017;;
 C;Cattle Decapitation;;Saint-Nolff;France;;;Motocultor;;;2022;;
 C;Causa Sui;;Moledo do Minho;Portugal;;Mainstage;SonicBlast;10;8;2018;;
 C;Celeste;;Nantes ;France;Scène Michelet (RIP);;;2;5;2014;Dream Factory;Revok, Comity
@@ -266,7 +265,7 @@ C;Conan;;Jaroměř;Tchéquie;;Metal Shop;Brutal Assault;10;8;2016;;
 C;Conan;;Saint-Nolff;France;;;Motocultor;;;2016;;
 C;Conan;;Bordeaux;France;Void (RIP);;;;;2017;;
 C;Conan;;Moledo do Minho;Portugal;;Mainstage;SonicBlast;10;8;2018;;
-C;Conan;;Clisson;France;;Valley;Hellfest;;;2019;;
+C;Conan;;Clisson;France;;Valley;Hellfest;;6;2019;;
 C;Conan;;Poitiers ;France;Confort Moderne;;;17;11;2019;;
 C;Conan;;Auzas;France;;;Homme Sauvage;;;2022;;
 C;Conan;;Maastricht;Pays-Bas;;;Samhain;;;2023;;
@@ -274,14 +273,14 @@ C;Conan;;Bourlon;France;;Abreuvoir;Rock In Bourlon;27;6;2026;;
 C;Conjurer;;Lyon ;France;Farmer (RIP);;;27;10;2022;;Aesmah
 C;Conjurer;;Bourlon;France;;Abreuvoir;Rock In Bourlon;;;2026;;
 C;Converge;;Viveiro;Espagne;;Ritual Stage;Resurrection Fest;1;8;2014;;
-C;Combichrist;;Clisson;France;;Temple;Hellfest;;;2019;;
+C;Combichrist;;Clisson;France;;Temple;Hellfest;;6;2019;;
 C;Combichrist;;Saint-Nolff;France;;;Motocultor;;;2022;;
 C;Coroner;;Theix;France;;Dave Mustage;Motocultor;18;8;2012;;
 C;Coroner;;Torcy;France;;Blackwaters;Fall Of Summer;5;9;2015;;
 C;Corrosion of Conformity;;Theix;France;;Supositor Stage;Motocultor;17;8;2012;;
 C;Corvus Corax;;Clisson;France;;Temple;Hellfest;16;6;2017;;
 C;Cough;;Jaroměř;Tchéquie;;Metal Gate;Brutal Assault;9;8;2017;;
-C;Cowards;;Clisson;France;;;Hellfest;;;2016;;
+C;Cowards;;Clisson;France;;Warzone;Hellfest;;6;2016;;
 C;Coven;;Tilburg;Pays-Bas;013 Poppodium;Mainstage;Roadburn;23;4;2017;;
 C;Coven;;Torcy;France;;;Fall Of Summer;;9;2017;;
 C;Crackhouse;;Nantes ;France;;;;;;2017;;
@@ -297,13 +296,13 @@ C;Crowbar;;Viveiro;Espagne;;RF Mainstage;Resurrection Fest;31;7;2014;;
 C;Crowbar;;Bilbao ;Espagne;Santana 27;;Kriston Fest;;;2016;;
 C;Crowbar;;Jaroměř;Tchéquie;;Jägermeister;Brutal Assault;11;8;2017;;
 C;Cruxifiction;;Torcy;France;;Sanctuary;Fall Of Summer;5;9;2014;;
-C;Cult of Fire;;Kuurne ;Belgique;Kubox;;Throne Fest;;;2022;;
+C;Cult of Fire;;Kuurne;Belgique;Kubox;;Throne Fest;29;5;2022;;
 C;Cult of Fire;;Londres;Royaume-Uni;Electric Ballroom;;Cosmic Void;17;9;2023;;
 C;Cult of Luna;;Mérignac ;France;Krakatoa;;;26;1;2013;Vertikal Tour;Abraham
 C;Cult of Luna;;Clisson;France;;Valley;Hellfest;22;6;2013;;
 C;Cult of Luna;;Paris ;France;Gaité Lyrique;;;12;4;2016;"""Somewhere Along the Highway"" in full";
 C;Cult of Luna;;Saint-Nolff;France;;;Motocultor;;;2016;;
-C;Cult of Luna;;Clisson;France;;Valley;Hellfest;;;2019;;
+C;Cult of Luna;;Clisson;France;;Valley;Hellfest;;6;2019;;
 C;Cult of Luna;;Saint-Nolff;France;;;Motocultor;;;2022;;
 C;Cult of Luna;;Paris ;France;Olympia;;;;;2023;;Russian Circles
 C;Cult of Luna;;Carhaix;France;;;Motocultor;;;2025;;
@@ -313,14 +312,14 @@ D;Dälek;;Clisson;France;;Valley;Hellfest;23;6;2018;;
 D;Dälek;;Bordeaux;France;Rock School Barbey;;;30;1;2019;;Dalla$
 D;Dälek;;Lyon ;France;Sonic;;;7;3;2026;;
 D;Dan Terminus;;Nantes ;France;Scène Michelet (RIP);;;24;2;2017;Asso Tonalité;Perturbator
-D;Dark Fortress;;Clisson;France;;;Hellfest;;;2016;;
+D;Dark Fortress;SPLIT;Clisson;France;;Temple;Hellfest;18;6;2016;;
 D;Dark Funeral;;Clisson;France;;;Hellfest;21;6;2015;;
 D;Dark Funeral;;Saint-Nolff;France;;;Motocultor;;;2022;;
 D;Darkened Nocturn Slaughtercult;;Jaroměř;Tchéquie;;;Brutal Assault;13;8;2016;;
 D;Darkspace;;Clisson;France;;;Hellfest;15;6;2012;;
 D;Darkspace;;Londres;Royaume-Uni;Electric Ballroom;;Cosmic Void;16;9;2023;;
 D;Darkspace;;Maastricht;Pays-Bas;;;Samhain;;;2023;;
-D;Darkspace;;Chevennez;Suisse;;;Forest Fest;;;2024;;
+D;Darkspace;;Chevennez;Suisse;Cabane forestière;;Forest Fest;13;7;2024;;
 D;Dark Tranquillity;;Theix;France;;;Motocultor;18;8;2012;;
 D;Dark Tranquillity;;Jaroměř;Tchéquie;;;Brutal Assault;11;8;2016;;
 D;Dark Tranquillity;;Bordeaux;France;Rock School Barbey;;;;;2018;;
@@ -338,7 +337,7 @@ D;Deafheaven;;Feyzin ;France;Epicerie Moderne;;;;;2022;;
 D;Deafheaven;;Tilburg;Pays-Bas;;;Roadburn;;;2023;"""Infinite Granite"" in full";
 D;Deafheaven;;Tilburg;Pays-Bas;;;Roadburn;;;2023;"""Sunbather"" in full";
 D;Death DTA;;Saint-Nolff;France;;;Motocultor;14;8;2015;;
-D;Death Alley;;Clisson;France;;;Hellfest;;;2016;;
+D;Death Alley;;Clisson;France;;Valley;Hellfest;19;6;2016;;
 D;Death Alley;;Mérignac ;France;Krakatoa;;;20;10;2017;;Mantar, Kadavar
 D;Death Angel;;Clisson;France;;;Hellfest;16;6;2012;;
 D;Deathless Void;;Tilburg;Pays-Bas;;;Roadburn;;;2023;;
@@ -348,7 +347,7 @@ D;Decapitated;;Jaroměř;Tchéquie;;;Brutal Assault;12;8;2017;;
 D;Deep Purple;;Clisson;France;;;Hellfest;21;6;2014;;
 D;Deep Purple;;Clisson;France;;;Hellfest;16;6;2017;;
 D;Def Leppard;;Clisson;France;;;Hellfest;21;6;2013;;
-D;Deicide;;Clisson;France;;;Hellfest;;;2016;;
+D;Deicide;;Clisson;France;;Temple;Hellfest;19;6;2016;;
 D;Deicide;;Carhaix;France;;;Motocultor;18;8;2023;"""Legion"" in full";
 D;Délétère;;Nantes ;France;Ferrailleur;;Black Speech;6;3;2020;Black Speech (annulé - Covid) ;Miserere Luminis
 D;Déluge;;Bordeaux;France;Void (RIP);;;8;2;2016;Insane Legions;Lifestream, Apokalyptic Sky
@@ -365,7 +364,7 @@ D;Der Weg Einer Freiheit;;Carhaix;France;;;Motocultor;19;8;2023;;
 D;Desaster;;Londres;Royaume-Uni;Underworld;;Cosmic Void;17;9;2023;;
 D;Destruction;;Torcy;France;;;Fall Of Summer;4;9;2015;;
 D;Destinity;;Saint-Médard-en-Jalles ;France;Estran;;Metal Rumble;25;9;2010;;Svart Crow, Offending, Super Tanker, Artery, Our Last Religion
-D;Destinity;;Clisson;France;;;Hellfest;;;2019;;
+D;Destinity;;Clisson;France;;;Hellfest;;6;2019;;
 D;Deströyer 666;;Saint-Nolff;France;;;Motocultor;16;8;2013;;
 D;Deströyer 666;;Clisson;France;;;Hellfest;20;6;2014;;
 D;Deströyer 666;;Torcy;France;;;Fall Of Summer;4;9;2015;;
@@ -401,7 +400,7 @@ D;Downfall of Gaia;;Bordeaux;France;Heretic Club (RIP);;;21;10;2013;;Vautour
 D;Downfall of Gaia;;Clisson;France;;;Hellfest;20;6;2014;;
 D;Dozer;;Clisson;France;;;Hellfest;22;6;2014;;
 D;Dragonforce;;Amnéville;France;Snowhall Park;;Sonisphère;9;6;2013;;
-D;Dropkick Murphys;;Clisson;France;;;Hellfest;;;2016;;
+D;Dropkick Murphys;;Clisson;France;;Mainstage 2;Hellfest;17;6;2016;;
 D;Duel;;Bordeaux;France;Void (RIP);;;19;11;2017;Heavy Psych Sound;Maniard
 D;Dying Fetus;;Saint-Nolff;France;;;Motocultor;18;8;2013;;
 D;Dying Fetus;;Jaroměř;Tchéquie;;;Brutal Assault;10;8;2016;;
@@ -409,7 +408,7 @@ D;Dying Fetus;;Saint-Nolff;France;;Supositor Stage;Motocultor;19;8;2018;;
 D;Dying Fetus;;Carhaix;France;;;Motocultor;20;8;2023;;
 D;Dysylumn;;Vaulx-en-Velin;France;Grrrnd Zero;;;5;5;2026;;Kamra, Siderean
 D;Dysylumn;;Clermont-Ferrand ;France;Raymonde;;;28;11;2026;;Viande, Orbot
-E;Earth;;Clisson;France;;;Hellfest;;;2016;;
+E;Earth;;Clisson;France;;Valley;Hellfest;17;6;2016;;
 E;Earthless;;Moledo do Minho;Portugal;;Mainstage;SonicBlast;11;8;2018;;
 E;Earthless;;Bordeaux;France;Salle du Grand Parc;;;8;5;2019;Make It Sabbathy #54;We Hunt Buffalo, Libido Fuzz
 E;Earthless;;Clermont-Ferrand ;France;Raymond Bar (RIP);;;;;2023;;
@@ -495,7 +494,7 @@ F;Frontierer;;Saint-Nolff;France;;;Motocultor;;;2022;;
 F;Frontierer;;Bourlon;France;;;Rock In Bourlon;27;6;2026;;
 F;Frontline Assembly;;Jaroměř;Tchéquie;;;Brutal Assault;11;8;2017;;
 F;Frustration;;Bordeaux;France;Salle du Grand Parc;;Bordeaux Rock;24;1;2020;;Nitzer Ebb, Succhiamo
-F;Fu Manchu;;Clisson;France;;;Hellfest;;;2016;;
+F;Fu Manchu;;Clisson;France;;Valley;Hellfest;18;6;2016;;
 F;Fuzz;;Cenon ;France;Parc Palmer;;;26;8;2015;Relâche/Allez Les Filles;
 G;Gaerea;;Nantes ;France;Ferrailleur;;;7;6;2016;Black Flag;Demande A La Poussière, Azziard, Sunstare
 G;Gaerea;;Carhaix;France;;;Motocultor;20;8;2023;;
@@ -505,10 +504,10 @@ G;Get The Shot;;Clisson;France;;Warzone;Hellfest;23;6;2018;;
 G;Gevurah;;Lyon;France;Rock n' Eat;;;26;5;2023;MoonFog Prod.;Serpent Noir, Abyssal Vacuum
 G;Ghold;;Nantes ;France;Ferrailleur;;;;;2016;;
 G;Ghold;;Bordeaux;France;Void (RIP);;;27;4;2017;;
-G;Ghost;;Clisson;France;;;Hellfest;;;2016;;
+G;Ghost;;Clisson;France;;Mainstage 2;Hellfest;19;6;2016;;
 G;Ghost Bath;;Clisson;France;;;Hellfest;18;6;2017;;
 G;Gnod;;Tilburg;Pays-Bas;013 Poppodium;Green Room;Roadburn;21;4;2017;;
-G;Goatsnake;;Clisson;France;;;Hellfest;;;2016;;
+G;Goatsnake;;Clisson;France;;Valley;Hellfest;18;6;2016;;
 G;Gondhawa;;Bordeaux;France;Deus Ex Machina;;;24;11;2023;Astrodøme;The Barking Spiders
 G;Glorior Belli;;Clisson;France;;;Hellfest;16;6;2012;;
 G;Glowsun;;Bordeaux;France;Bootleg (RIP);;;18;9;2013;Make It Sabbathy #1;Mars Red Sky
@@ -532,7 +531,7 @@ G;Gojira;;Tournefeuille ;France;Phare;;;25;5;2012;;Slayer
 G;Gojira;;Clisson;France;;;Hellfest;23;6;2013;;
 G;Gojira;;Viveiro;Espagne;;;Resurrection Fest;2;8;2014;;
 G;Gojira;;Jaroměř;Tchéquie;;;Brutal Assault;11;8;2016;;
-G;Gojira;;Clisson;France;;;Hellfest;;;2019;;
+G;Gojira;;Clisson;France;;;Hellfest;;6;2019;;
 G;Gorgoroth;;Clisson;France;;;Hellfest;21;6;2014;;
 G;Gorod;;Bordeaux;France;Rock School Barbey;;Halloween Invasion;31;10;2009;;Juggernaut, Warattah, Tormenta, Pastors Of Muppets
 G;Gorod;;Clisson;France;;;Hellfest;15;6;2012;;
@@ -562,7 +561,7 @@ H;Hällas;;Bègles ;France;BT59;;;15;11;2019;;
 H;Hamferð;;Torcy;France;;;Fall Of Summer;5;9;2015;;
 H;Hamferð;;Bruxelles ;Belgique;Botanique;;;2;10;2024;;Oranssi Pazuzu, Solstafir
 H;Hangman's Chair ;SPLIT;Bordeaux;France;Iboat (RIP);;;1;4;2016;;Past
-H;Hangman's Chair;SPLIT;Clisson;France;;;Hellfest;;;2016;;
+H;Hangman's Chair;SPLIT;Clisson;France;;Valley;Hellfest;18;6;2016;;
 H;Hangman's Chair;SPLIT;Saint-Nolff;France;;Massey Ferguscène;Motocultor;17;8;2018;;
 H;Hangman's Chair;SPLIT;Braud-et-Saint-Louis;France;;;Black Bass;1;9;2018;;
 H;Hangman's Chair;SPLIT;Lyon ;France;Rock n' Eat;;;9;12;2021;;Lódź
@@ -574,11 +573,11 @@ H;Hark;SPLIT;Braud-et-Saint-Louis;France;;;Black Bass;2;9;2017;;
 H;Hatebreed;;Clisson;France;;;Hellfest;21;6;2013;;
 H;Hatebreed;;Clisson;France;;;Hellfest;17;6;2012;;
 H;Havok;;Viveiro;Espagne;;;Resurrection Fest;2;8;2014;;
-H;Havukruunu;;Kuurne ;Belgique;Kubox;;Throne Fest;;;2022;;
+H;Havukruunu;;Kuurne;Belgique;Kubox;;Throne Fest;29;5;2022;;
 H;Hawkwind;;Clisson;France;;;Hellfest;18;6;2017;;
 H;Health;;Villeurbanne ;France;Transbordeur;;;18;10;2022;;Perturbator, Author & Punisher
 H;Health;;Carhaix;France;;;Motocultor;18;8;2023;;
-H;Heaven Shall Burn;;Clisson;France;;;Hellfest;;;2016;;
+H;Heaven Shall Burn;;Clisson;France;;Warzone;Hellfest;;6;2016;;
 H;Herder;;Clisson;France;;;Hellfest;21;6;2014;;
 H;Hexekration Rites;;Lyon ;France;Rock n' Eat;;;17;6;2025;;
 H;Heymoonshaker;;Mérignac ;France;Krakatoa;;;;;2016;;
@@ -600,7 +599,7 @@ H;Hour Of Penance;;Clisson;France;;;Hellfest;17;6;2012;;
 H;Hour Of Penance;;Jaroměř;Tchéquie;;;Brutal Assault;10;8;2017;;
 H;Hyrgal;;Bordeaux;France;Heretic Club (RIP);;;31;5;2008;Fuck God Disease Process release party;Otargos
 H;Hyrgal;;Bordeaux;France;Void (RIP);;;6;10;2018;Musique d'Apéritif/Void;The Cosmic Dead, Slift
-H;Hyrgal;;Clisson;France;;;Hellfest;;;2019;;
+H;Hyrgal;;Clisson;France;;;Hellfest;;6;2019;;
 I;I Hate Models;;Bordeaux;France;Warehouse;;;26;1;2020;RAW / Geist Agency;
 I;Immortal;SPLIT;Theix;France;;;Motocultor;19;8;2012;;
 I;Immortal;SPLIT;Clisson;France;;;Hellfest;22;6;2013;;
@@ -617,7 +616,7 @@ I;In Flames;;Clisson;France;;;Hellfest;21;6;2015;;
 I;Incantation;;Theix;France;;;Motocultor;17;8;2012;;
 I;Incantation;;Villeurbanne ;France;CCO (RIP);;;28;10;2022;;Wolves In The Throne Room, Stygian Bough
 I;Infestus;;Clisson;France;;;Hellfest;20;6;2015;;
-I;"Inquisition	";;Clisson;France;;;Hellfest;;;2016;;
+I;"Inquisition	";;Clisson;France;;Temple;Hellfest;17;6;2016;;
 I;"Inquisition	";;Theix;France;;;Motocultor;17;8;2012;;
 I;Insomnium;;Clisson;France;;;Hellfest;17;6;2012;;
 I;Insomnium;;Jaroměř;Tchéquie;;;Brutal Assault;13;8;2016;;
@@ -657,7 +656,7 @@ K;Kamra;;Vaulx-en-Velin;France;Grrrnd Zero;;;5;5;2026;;Siderean, Dysylumn
 K;Karma to Burn;RIP;Clisson;France;;;Hellfest;22;6;2013;;
 K;Karma to Burn ;RIP;Bordeaux;France;Void (RIP);;;;;2017;Make It Sabbathy;Ethili
 K;Katatonia;;Bordeaux;France;Galerie Tatry (RIP);;;20;3;2010;Eclipse;Swallow the Sun, Long Distance Calling
-K;Katatonia;;Clisson;France;;;Hellfest;;;2016;;
+K;Katatonia;;Clisson;France;;Altar;Hellfest;19;6;2016;;
 K;Katatonia;;Carhaix;France;;;Motocultor;18;8;2023;;
 K;Katatonia;;Maastricht;Pays-Bas;;;Samhain;;;2023;;
 K;Kavinsky;RIP;Nantes;France;Warehouse;;;15;2;2019;;
@@ -668,7 +667,7 @@ K;Kikagaku Moyo;SPLIT;Vollèges;Suisse;Col du Lein;;PALP - Rocklette;14;8;2021;;
 K;Killing Joke;;Clisson;France;;;Hellfest;20;6;2015;;
 K;King Buffalo;;Paris ;France;Glazart;;;30;7;2017;Stoned Gatherings;Elder, King Buffalo, Toner Low, Child
 K;King Buffalo;;Carhaix;France;;;Motocultor;;;2025;;
-K;King Dude;;Clisson;France;;;Hellfest;;;2016;;
+K;King Dude;;Clisson;France;;Valley;Hellfest;19;6;2016;;
 K;King Dude;;Nantes ;France;Scène Michelet (RIP);;;;;2018;;
 K;King Gizzard & the Lizard Wizard;;Paris ;France;Olympia;;;;;2019;;
 K;King Gizzard & the Lizard Wizard;;Ramonville-Saint-Agne;France;Bikini;;;;;2023;;
@@ -690,8 +689,8 @@ K;Krisiun;;Clisson;France;;;Hellfest;16;6;2017;;
 K;Krisiun;;Bordeaux;France;Rock School Barbey;;;13;3;2019;Access Live;Septic Flesh
 K;Kruger ;SPLIT;Bordeaux;France;Heretic Club (RIP);;;;;2013;;
 K;Kvelertak;;Toulouse;France;Metronum;;;29;10;2015;Deux dates fusionnées;Black Bomb A, Black Knives
-K;Kvelertak;;Clisson;France;;;Hellfest;;;2016;;
-K;Kvelertak;;Clisson;France;;;Hellfest;;;2019;;
+K;Kvelertak;;Clisson;France;;Warzone;Hellfest;;6;2016;;
+K;Kvelertak;;Clisson;France;;;Hellfest;;6;2019;;
 K;Kylesa;;Clisson;France;;;Hellfest;21;6;2014;;
 L;Lamb of God;;Clisson;France;;;Hellfest;19;6;2015;;
 L;Le Peuple de l'Herbe;;Marmande;France;;;Garorock;2;4;2010;;
@@ -743,13 +742,13 @@ M;Maidavale;;Bordeaux;France;Void (RIP);;;21;2;2018;Make It Sabbathy #45;Denizen
 M;Maidavale;;Bordeaux;France;Salle du Grand Parc;;Sidéral Bordeaux Psych Fest;15;3;2019;Astrodøme;
 M;Maidavale;;Pessac ;France;Royal;;;28;2;2025;;Karkara
 M;Mammoth Storm;;Nantes ;France;Ferrailleur;;;25;7;2016;;
-M;Mantar;;Clisson;France;;;Hellfest;;;2016;;
+M;Mantar;;Clisson;France;;Valley;Hellfest;18;6;2016;;
 M;Mantar;;Saint-Nolff;France;;Massey Ferguscène;Motocultor;18;8;2017;;
 M;Mantar;;Mérignac ;France;Krakatoa;;;20;10;2017;;Kadavar, Mantar
 M;Mantar;;Moledo do Minho;Portugal;;Mainstage;SonicBlast;10;8;2018;;
 M;Maquina;;Bourlon;France;;;Rock In Bourlon;28;6;2026;;
 M;Marduk;;Clisson;France;;;Hellfest;23;6;2013;;
-M;Marduk;;Torcy;France;;;Fall Of Summer;;;2017;;
+M;Marduk;;Torcy;France;;;Fall Of Summer;9;9;2017;;
 M;Mare;;Londres;Royaume-Uni;02 Academy Islington;;Cosmic Void;15;9;2023;;
 M;Marilyn Manson;;Paris ;France;Zénith;;;21;12;2009;The High End of Low Tour;
 M;Marilyn Manson;;Clisson;France;;;Hellfest;20;6;2015;;
@@ -778,17 +777,17 @@ M;Merrimack;;Clisson;France;;;Hellfest;15;6;2012;;
 M;Meshuggah;;Mérignac ;France;Krakatoa;;;1;12;2012;Ophidian Trek Tour. Base Prod.;Decapited, CB Murdoc
 M;Meshuggah;;Clisson;France;;;Hellfest;19;6;2015;;
 M;Messa;;Anvers ;Belgique;Trix;Vulture;DesertFest;14;10;2018;;
-M;Messa;;Clisson;France;;;Hellfest;;;2019;;
+M;Messa;;Clisson;France;;;Hellfest;;6;2019;;
 M;Messa;;Auzas;France;;;Homme Sauvage;;;2022;;
 M;Messa;;Lyon ;France;Périscope;;;8;6;2023;Close Tour (line up extended);Sathonay
 M;Messa;;Carhaix;France;;;Motocultor;20;8;2023;;
 M;Metalucifer;;Torcy;France;;;Fall Of Summer;5;9;2015;;
 M;Metronomy;;Marmande;France;Parc des Expositions;;Garorock;4;4;2009;;
 M;Metronomy;;Talence ;France;Médoquine (RIP);;;6;11;2014;Love Letters Tour. Talent Boutique;Glass Animals
-M;Mgła;;Clisson;France;;;Hellfest;;;2016;;
+M;Mgła;;Clisson;France;;Temple;Hellfest;19;6;2016;;
 M;Mgła;;Jaroměř;Tchéquie;;;Brutal Assault;13;8;2016;;
 M;Mgła;;Saint-Nolff;France;;;Motocultor;;;2019;;
-M;Mgła;;Kuurne ;Belgique;Kubox;;Throne Fest;;;2022;;
+M;Mgła;;Kuurne;Belgique;Kubox;;Throne Fest;28;5;2022;;
 M;Mgła;;Rillieux-la-Pape ;France;Ô Totem;;;25;11;2022;;Ulcerate
 M;Midnight;;Saint-Nolff;France;;;Motocultor;;;2019;;
 M;Midnight;;Lyon ;France;Rock n' Eat;;;;;2022;;
@@ -806,12 +805,12 @@ M;Miserere Luminis;;Nantes ;France;Ferrailleur;;Black Speech;6;3;2020;Black Spee
 M;Miserere Luminis;;Lyon ;France;Rock n' Eat;;;20;11;2024;MoonFog Prod.;Givre, Stories Bones Tell
 M;Miserere Luminis;;Lyon ;France;Rock n' Eat;;;15;4;2026;MoonFog Prod.;Détresse, Stories Bones Tell
 M;MisÞyrming;;Clisson;France;;Temple;Hellfest;23;6;2018;;
-M;MisÞyrming;;Kuurne ;Belgique;Kubox;;Throne Fest;;;2022;;
+M;MisÞyrming;;Kuurne;Belgique;Kubox;;Throne Fest;27;5;2022;;
 M;MisÞyrming;;Londres;Royaume-Uni;02 Academy Islington;;Cosmic Void;15;9;2023;;
-M;MisÞyrming;;Chevennez;Suisse;;;Forest Fest;;;2024;;
+M;MisÞyrming;;Chevennez;Suisse;Cabane forestière;;Forest Fest;12;7;2024;;
 M;Molchat Doma;;Villeurbanne ;France;Transbordeur;;;31;10;2024;;
 M;Moonsorrow;;Clisson;France;;;Hellfest;15;6;2012;;
-M;Moonsorrow;;Clisson;France;;;Hellfest;;;2016;;
+M;Moonsorrow;;Clisson;France;;Temple;Hellfest;18;6;2016;;
 M;Moonsorrow;;Simandre-sur-Suran;France;;;Ragnard Rock;;;2016;;
 M;Moonsorrow;;Jaroměř;Tchéquie;;;Brutal Assault;13;8;2016;;
 M;Monarque;;Simandre-sur-Suran;France;;;Ragnard Rock;;;2016;;
@@ -822,7 +821,7 @@ M;Monkey3;;Saint-Nolff;France;;Dave Mustage;Motocultor;20;8;2017;;
 M;Mono;;Jaroměř;Tchéquie;;;Brutal Assault;12;8;2016;;
 M;Monolithe;;Clisson;France;;;Hellfest;17;6;2017;;
 M;Monolord;;Bordeaux;France;Heretic Club (RIP);;;27;2;2015;Make It Sabbathy #14;Salem's Pot, Greyfell
-M;Monolord;;Clisson;France;;;Hellfest;;;2016;;
+M;Monolord;;Clisson;France;;Valley;Hellfest;17;6;2016;;
 M;Monolord;;Bordeaux;France;Void (RIP);;;10;10;2017;Make It Sabbathy #42;Conan, Powder For Pigeons
 M;Monolord;;Clisson;France;;Valley;Hellfest;23;6;2018;;
 M;Monolord;;Carhaix;France;;;Motocultor;;;2025;;
@@ -837,7 +836,7 @@ M;Moundrag;;Bourlon;France;;;Rock In Bourlon;28;6;2026;;
 M;Mourir;;Clermont-Ferrand ;France;Raymond Bar (RIP);;Jus de Raymond;29;4;2023;;Fange, Michel Anoia
 M;Mourir;;Bourlon;France;;;Rock In Bourlon;26;6;2026;;
 M;Municipal Waste;;Theix;France;;;Motocultor;18;8;2012;;
-M;Municipal Waste;;Clisson;France;;;Hellfest;;;2016;;
+M;Municipal Waste;;Clisson;France;;Mainstage 1;Hellfest;19;6;2016;;
 M;Municipal Waste;;Saint-Nolff;France;;Supositor Stage;Motocultor;19;8;2018;;
 M;Mütterlein;;Auzas;France;;;Homme Sauvage;;;2022;feat. Treha Sektori;
 M;Mütterlein;;Tilburg;Pays-Bas;;;Roadburn;;;2023;;
@@ -874,7 +873,7 @@ N;Neurosis;;Clisson;France;;Valley;Hellfest;23;6;2018;;
 N;New Candys;;Bordeaux;France;Salle du Grand Parc;;Sidéral Bordeaux Psych Fest;16;3;2019;Astrodøme;
 N;New Candys;;Bordeaux;France;Vivres de l'Art;;Astroshow Open Air;19;9;2019;Astrodøme;You Said Strange, The Warlocks
 N;Nibana;;Assieu;France;;;Spiritus Silvam;;;2024;;
-N;Nibana;;Vieure;France;;;Hadra;;;2024;;
+N;Nibana;;Vieure;France;;Cocon;Hadra;24;8;2024;;
 N;Nile;;Clisson;France;;;Hellfest;21;6;2014;;
 N;Nile;;Torcy;France;;;Fall Of Summer;4;9;2015;;
 N;Nile;;Jaroměř;Tchéquie;;;Brutal Assault;10;8;2017;;
@@ -902,7 +901,7 @@ O;Orange Goblin;SPLIT;Saint-Nolff;France;;;Motocultor;18;8;2013;;
 O;Orange Goblin ;SPLIT;Mérignac ;France;Krakatoa;;;16;10;2014;;Saint Vitus
 O;Orange Goblin;SPLIT;Clisson;France;;;Hellfest;20;6;2015;;
 O;Orange Goblin;SPLIT;Saint-Nolff;France;;;Motocultor;16;8;2015;;
-O;Orange Goblin;SPLIT;Torcy;France;;;Fall Of Summer;;;2017;;
+O;Orange Goblin;SPLIT;Torcy;France;;;Fall Of Summer;9;9;2017;;
 O;Orange Goblin;SPLIT;Clisson;France;;Valley;Hellfest;23;6;2018;;
 O;Orange Goblin ;SPLIT;Anvers ;Belgique;Trix;Desert;DesertFest;13;10;2018;;
 O;Orange Goblin;SPLIT;Saint-Nolff;France;;;Motocultor;;;2022;;
@@ -979,7 +978,7 @@ R;Radio Moscow;;Bordeaux;France;Salle du Grand Parc;;Sidéral Bordeaux Psych Fes
 R;Radium;;Bègles ;France;BT59;;;21;1;2012;Exit Mankind Tour. Audiogenic Prod.;Micropoint
 R;Rammstein;;Paris ;France;Bercy;;;7;3;2011;Made in Germany Tour;Deathstars
 R;Rammstein;;Montpellier ;France;Park&Suites Arena- Parc des Expositions;;;23;4;2013;;
-R;Rammstein;;Clisson;France;;;Hellfest;;;2016;;
+R;Rammstein;;Clisson;France;;Mainstage 1;Hellfest;17;6;2016;;
 R;Rancid;;Clisson;France;;;Hellfest;16;6;2017;;
 R;Razor;;Torcy;France;;;Fall Of Summer;5;9;2015;;
 R;Red Fang;;Clisson;France;;;Hellfest;22;6;2013;;
@@ -992,13 +991,13 @@ R;Regarde Les Hommes Tomber;;Saint-Nolff;France;;;Motocultor;18;8;2013;;
 R;Regarde Les Hommes Tomber;;Bordeaux;France;Heretic Club (RIP);;;;;2013;;
 R;Regarde Les Hommes Tomber;;Orléans ;France;Astrolabe;;;;;2015;;Amenra
 R;Regarde Les Hommes Tomber;;Saint-Nolff;France;;;Motocultor;;;2016;;
-R;Regarde Les Hommes Tomber;;Kuurne ;Belgique;Kubox;;Throne Fest;;;2022;;
+R;Regarde Les Hommes Tomber;;Kuurne;Belgique;Kubox;;Throne Fest;28;5;2022;;
 R;Regarde Les Hommes Tomber;;La Rochelle ;France;Sirène;;Francofolies;13;7;2023;;
 R;Rendez-vous;;Saint-Médard-en-Jalles ;France;;;Jalles House Rock;8;7;2017;;
 R;Rendez-vous;;Bordeaux;France;Caserne Niel / Darwin;Scène Caserne;Climax;8;9;2018;;JC Satan, Denzel Curry, Arnaud Rebotini
 R;Rendez-vous;;Saint-Nolff;France;;Massey Ferguscène;Motocultor;17;8;2018;;
 R;Rendez-vous;;Bordeaux;France;Salle du Grand Parc;;Bordeaux Rock;25;1;2020;;Ride, Cosmopaark
-R;Rendez-vous;;Braud-et-Saint-Louis;France;;;Black Bass;;;2023;;
+R;Rendez-vous;;Braud-et-Saint-Louis;France;;;Black Bass;26;8;2023;;
 R;Revocation;;Saint-Nolff;France;;Supositor Stage;Motocultor;20;8;2017;;
 R;Rezn;;Bourlon;France;;;Rock In Bourlon;28;6;2026;;
 R;Rise Against;;Clisson;France;;Warzone;Hellfest;22;6;2018;;
@@ -1023,7 +1022,7 @@ S;Samsara Blues Experiment;;Clisson;France;;;Hellfest;19;6;2015;;
 S;Samsara Blues Experiment;;Paris ;France;O'Sullivans Backstage by the Mill;;;19;5;2017;Garmonbozia;Kaleidobolt
 S;Samsara Blues Experiment;;Moledo do Minho;Portugal;;Mainstage;SonicBlast;10;8;2018;;
 S;Saor;;Clisson;France;;Temple;Hellfest;22;6;2018;;
-S;Sargeist;;Kuurne ;Belgique;Kubox;;Throne Fest;;;2022;;
+S;Sargeist;;Kuurne;Belgique;Kubox;;Throne Fest;27;5;2022;;
 S;Satan;;Torcy;France;;;Fall Of Summer;5;9;2015;;
 S;Satyricon;;Clisson;France;;;Hellfest;15;6;2012;;
 S;Saviours;;Bordeaux;France;Bootleg (RIP);;;;;2016;;
@@ -1052,7 +1051,7 @@ S;Slash;;Clisson;France;;;Hellfest;20;6;2015;;
 S;Slayer;SPLIT;Tournefeuille ;France;Phare;;;25;5;2012;;Gojira
 S;Slayer;SPLIT;Amnéville;France;Snowhall Park;;Sonisphère;8;6;2013;;
 S;Slayer;SPLIT;Clisson;France;;;Hellfest;20;6;2014;;
-S;Slayer;SPLIT;Clisson;France;;;Hellfest;;;2016;;
+S;Slayer;SPLIT;Clisson;France;;Mainstage 1;Hellfest;19;6;2016;;
 S;Sleep ;SPLIT;Belfort;France;;;Eurockéennes;3;7;2016;;
 S;Sleep ;SPLIT;Paris ;France;Trabendo;;;15;5;2018;;
 S;Slift;;Braud-et-Saint-Louis;France;;;Black Bass;31;8;2018;;
@@ -1074,7 +1073,7 @@ S;Smash Hit Combo;;Bordeaux;France;Bootleg (RIP);;;30;11;2013;XVII Prod. / Go Mu
 S;Smash Hit Combo;;Bègles ;France;BT59;;;;;2017;;
 S;Sodom;;Torcy;France;;;Fall Of Summer;6;9;2014;;
 S;Sodom;;Saint-Nolff;France;;;Motocultor;15;8;2015;;
-S;Sodom;;Kuurne ;Belgique;Kubox;;Throne Fest;;;2022;;
+S;Sodom;;Kuurne;Belgique;Kubox;;Throne Fest;29;5;2022;;
 S;Sodom;;Carhaix;France;;;Motocultor;19;8;2023;;
 S;"Soilwork	";;Clisson;France;;;Hellfest;22;6;2014;;
 S;"Soilwork	";;Clisson;France;;;Hellfest;17;6;2017;;
@@ -1093,11 +1092,11 @@ S;Soulfly;;Clisson;France;;;Hellfest;21;6;2014;;
 S;Somali Yacht Club;;Bordeaux;France;Void (RIP);;;28;10;2018;Make It Sabbathy #50 Surprise;Stoned Jesus
 S;Somali Yacht Club;;Vollèges;Suisse;Col du Lein;;PALP - Rocklette;;;2021;;Kikagaku Moyo
 S;Soundgarden;RIP;Clisson;France;;;Hellfest;22;6;2014;;
-S;Spectral Wound;;Kuurne ;Belgique;Kubox;;Throne Fest;;;2022;;
+S;Spectral Wound;;Kuurne;Belgique;Kubox;;Throne Fest;27;5;2022;;
 S;Spectral Wound;;Bourlon;France;;;Rock In Bourlon;;;2023;;
 S;Status Quo;;Clisson;France;;;Hellfest;21;6;2014;;
 S;Steak;;Bordeaux;France;Heretic Club (RIP);;;10;4;2015;Make It Sabbathy #16;Domadora, Crystal Head
-S;Steak Number Eight ;SPLIT;Clisson;France;;;Hellfest;;;2016;;
+S;Steak Number Eight ;SPLIT;Clisson;France;;Mainstage 1;Hellfest;18;6;2016;;
 S;Steel Panther;;Clisson;France;;;Hellfest;17;6;2017;;
 S;Steve n' Seagulls;;Carhaix;France;;;Motocultor;17;8;2023;;
 S;Stille Volk;;Theix;France;;;Motocultor;17;8;2012;;
@@ -1107,7 +1106,7 @@ S;Stille Volk;;Auzas;France;;;Homme Sauvage;;;2022;;
 S;Stone Sour;;Amnéville;France;Snowhall Park;;Sonisphère;9;6;2013;;
 S;Stone Sour;;Clisson;France;;;Hellfest;23;6;2013;;
 S;Stonebirds;;Cenon;France;Rocher de Palmer;;;18;9;2015;;Mars Red Sky
-S;Stonebirds;;Clisson;France;;;Hellfest;;;2016;;
+S;Stonebirds;;Clisson;France;;Valley;Hellfest;17;6;2016;;
 S;Stonebirds;;Bordeaux;France;Void (RIP);;;31;5;2018;Make It Sabbathy #48;Witchfinder
 S;Stonebirds;;Nantes ;France;Scène Michelet (RIP);;;5;3;2020;;
 S;Stoned Jesus;;Bordeaux;France;Heretic Club (RIP);;;30;3;2015;Make It Sabbathy #15;Space Fisters
@@ -1162,7 +1161,7 @@ T;Thaw;;Jaroměř;Tchéquie;;;Brutal Assault;10;8;2016;;
 T;TH Da Freak;;Bordeaux;France;Void (RIP);;;7;12;2017;Flippin' Freaks;Wet Dye Dream, The Big Idea
 T;The Algorithm;;Saint-Nolff;France;;Massey Ferguscène;Motocultor;19;8;2017;;
 T;The Arrs;SPLIT;Clisson;France;;;Hellfest;23;6;2013;;
-T;The Arrs;SPLIT;Clisson;France;;;Hellfest;;;2016;;
+T;The Arrs;SPLIT;Clisson;France;;Warzone;Hellfest;17;6;2016;;
 T;The Arrs ;SPLIT;Bègles ;France;BT59;;;;;2017;;
 T;The Birthday Massacre;;Paris ;France;Locomotive (RIP);;;30;10;2007;Walking With Strangers Tour. Elianor/New Art;Jadallys, Fixxx, Psycho Luna
 T;The Black Angels;;Ramonville-Saint-Agne;France;Bikini;;;1;2;2023;;
@@ -1197,7 +1196,7 @@ T;The Moon and The Night Spirit;;Simandre-sur-Suran;France;;;Ragnard Rock;19;7;2
 T;The Myrrors;;Bordeaux;France;Astrodøme (RIP);;;25;2;2018;Astrodøme;
 T;The Ocean;;Viveiro;Espagne;;;Resurrection Fest;31;7;2014;;
 T;The Ocean;;Saint-Nolff;France;;;Motocultor;15;8;2015;;
-T;The Ocean;;Clisson;France;;;Hellfest;;;2019;;
+T;The Ocean;;Clisson;France;;;Hellfest;;6;2019;;
 T;The Ocean;;Saint-Nolff;France;;;Motocultor;;;2022;;
 T;The Old Dead Tree ;;Clisson;France;;;Hellfest;22;6;2013;;
 T;The Psychotic Monks;;Bordeaux;France;Void (RIP);;;3;2;2018;Make It Sabbathy #44;Black Bird Hill, Persepolis, (TMGT annulé)
@@ -1216,13 +1215,13 @@ T;The Vintage Caravan;;Clisson;France;;;Hellfest;18;6;2017;;
 T;The Well;;Bordeaux;France;Voûte;;;8;12;2019;;
 T;The Wounded Kings;SPLIT;Clisson;France;;;Hellfest;20;6;2015;;
 T;The Young Gods;;Saint-Nolff;France;;Massey Ferguscène;Motocultor;17;8;2018;;
-T;The Young Gods;;Clisson;France;;;Hellfest;;;2019;;
+T;The Young Gods;;Clisson;France;;;Hellfest;;6;2019;;
 T;The Young Gods;;Saint-Nolff;France;;;Motocultor;;;2022;;
 T;Throane;;Paris ;France;Voûtes;;;23;3;2018;;Shantidas
 T;Thy Light;;Londres;Royaume-Uni;Underworld;;Cosmic Void;16;9;2023;;
 T;Token;;Bègles ;France;BT59;;;11;4;2019;;
 T;Toner Low;;Paris ;France;Glazart;;;30;7;2017;Stoned Gatherings;Elder, King Buffalo, Toner Low, Child
-T;Torche;;Clisson;France;;;Hellfest;;;2016;;
+T;Torche;;Clisson;France;;Valley;Hellfest;18;6;2016;;
 T;Toundra;;Bordeaux;France;;;;;;2015;;
 T;Toundra;;Bordeaux;France;;;;4;5;2018;Metronome Fest;Des Astres, Solitone
 T;Trap Them;;Clisson;France;;;Hellfest;18;6;2017;;
@@ -1269,7 +1268,7 @@ U;Umuru;;Bourlon;France;;;Rock In Bourlon;28;6;2026;;
 U;Uncommonmenfrommars;;Saint-Nolff;France;;;Motocultor;17;8;2013;;
 U;Uncle Acid & The Dead Beats;;Bordeaux;France;Rock School Barbey;;;15;10;2015;Base Prod. / Make It Sabbathy;Spiders
 U;Uncle Acid & The Dead Beats;;Bilbao ;Espagne;Santana 27;;Kriston Fest;;;2016;;
-U;Uncle Acid & The Dead Beats;;Clisson;France;;;Hellfest;;;2019;;
+U;Uncle Acid & The Dead Beats;;Clisson;France;;;Hellfest;;6;2019;;
 U;Uncle Acid & The Dead Beats;;Toulouse;France;Metronum;;;10;5;2023;;Gaupa, Blood Ceremony
 U;Uncle Acid & The Dead Beats;;Bourlon;France;;;Rock In Bourlon;28;6;2026;;
 U;Under the Surface;;Tilburg;Pays-Bas;;;Roadburn;;;2023;;
@@ -1278,7 +1277,7 @@ U;Uneven Structure;;Montpellier ;France;Black Sheep;;;30;9;2013;French Connexion
 U;Uneven Structure;;Bordeaux;France;Iboat (RIP);;;;;2017;;
 U;Unida ;SPLIT;Clisson;France;;;Hellfest;22;6;2014;;
 U;Uriah Heep;;Clisson;France;;;Hellfest;16;6;2012;;
-U;Urgehal;;Kuurne ;Belgique;Kubox;;Throne Fest;;;2022;;
+U;Urgehal;;Kuurne;Belgique;Kubox;;Throne Fest;28;5;2022;;
 U;Urgehal;;Londres;Royaume-Uni;Electric Ballroom;;Cosmic Void;16;9;2023;;
 V;Valborg;;Tilburg;Pays-Bas;013 Poppodium;Green Room;Roadburn;23;4;2017;;
 V;Vampire;;Torcy;France;;;Fall Of Summer;5;9;2014;;
@@ -1288,12 +1287,12 @@ V;Vektor;;Clisson;France;;;Hellfest;21;6;2013;;
 V;Vektor;;Jaroměř;Tchéquie;;;Brutal Assault;10;8;2016;;
 V;Venom;;Torcy;France;;;Fall Of Summer;5;9;2014;;
 V;Venom;;Clisson;France;;;Hellfest;20;6;2015;;
-V;Venom;;Torcy;France;;;Fall Of Summer;;;2017;;
+V;Venom;;Torcy;France;;;Fall Of Summer;9;9;2017;;
 V;Verdun;;Clisson;France;;;Hellfest;16;6;2017;;
 V;Vildjharta;;Viveiro;Espagne;;;Resurrection Fest;1;8;2014;;
 V;Violent Magic Orchestra;;Lyon;France;Sucre;;Nuits Sonores;29;5;2025;;
 V;Vôdûn;;Clisson;France;;;Hellfest;18;6;2017;;
-V;Vomitory;;Clisson;France;;;Hellfest;;;2019;;
+V;Vomitory;;Clisson;France;;;Hellfest;;6;2019;;
 V;Vorkreist;;Torcy;France;;;Fall Of Summer;6;9;2014;;
 V;Vreid;;Clisson;France;;;Hellfest;22;6;2014;;
 W;Wardruna;;Simandre-sur-Suran;France;;;Ragnard Rock;17;7;2015;;
@@ -1331,7 +1330,7 @@ W;Witchthroat Serpent;;Bordeaux;France;Void (RIP);;;24;3;2016;Make It Sabbathy #
 W;Witchthroat Serpent;;Saint-Nolff;France;;;Motocultor;;;2016;;
 W;Witchthroat Serpent;;Nantes ;France;Scène Michelet (RIP);;West Stoner Sessions;1;2;2018;;
 W;Witchthroat Serpent;;Bordeaux;France;Void (RIP);;;5;5;2018;Make It Sabbathy #47;Suma, Clystone
-W;Wo Fat;;Clisson;France;;;Hellfest;;;2016;;
+W;Wo Fat;;Clisson;France;;Valley;Hellfest;17;6;2016;;
 W;Wo Fat;;Anvers ;Belgique;Trix;Canyon;DesertFest;13;10;2018;;
 W;Wolfheart;;Jaroměř;Tchéquie;;;Brutal Assault;11;8;2017;;
 W;Wolfmother;;Bilbao ;Espagne;Santana 27;;Kriston Fest;;;2016;;
@@ -1345,6 +1344,8 @@ W;Wolves In The Throne Room;;Tilburg;Pays-Bas;013 Poppodium;Mainstage;Roadburn;2
 W;Wolves In The Throne Room;;Jaroměř;Tchéquie;;;Brutal Assault;9;8;2017;;
 W;Wolves In The Throne Room;;Villeurbanne ;France;CCO (RIP);;;28;10;2022;;Stygian Bough, Incantation
 W;Wolves In The Throne Room;;Tilburg;Pays-Bas;;;Roadburn;20;4;2023;"""Shadow Moon Kingdom"" show";
+W;Whoredom Rife;;Kuurne;Belgique;Kubox;;Throne Fest;28;5;2022;;
+W;Whoredom Rife;;Chevennez;Suisse;Cabane forestière;;Forest Fest;13;7;2024;;
 W;Wovenhand;RIP;Clisson;France;;;Hellfest;19;6;2015;;
 W;Wyatt E.;;Clermont-Ferrand ;France;Raymond Bar (RIP);;;9;5;2023;;Sum Of R, Lassolas
 W;Wyatt E.;;Bourlon;France;;;Rock In Bourlon;;;2023;Show spécial avec instruments orientaux;
@@ -1364,7 +1365,7 @@ Y;Year of No Light;RIP;Carhaix;France;;;Motocultor;;;2025;;
 Y;Yob;;Orléans ;France;Astrolabe;;;2;10;2016;;Black Cobra
 Y;Yob;;Anvers ;Belgique;Trix;Desert;DesertFest;14;10;2018;;
 Y;Yob;;Cenon;France;Rocher de Palmer;;;25;10;2018;Make It Sabbathy #50 - Part. 1;Wiegedood
-Y;Yob;;Clisson;France;;;Hellfest;;;2019;;
+Y;Yob;;Clisson;France;;;Hellfest;;6;2019;;
 Y;Yob;;Feyzin ;France;Epicerie Moderne;;;6;5;2022;"""Atma"" in full";Spirit Adrift
 Y;Yuri Gagarin;;Anvers ;Belgique;Trix;Canyon;DesertFest;14;10;2018;;
 Z;Zhrine;;Tilburg;Pays-Bas;Eglise Het Patronaat;;Roadburn;21;4;2017;;
